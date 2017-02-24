@@ -24,9 +24,16 @@ let movie = {
                                    ] 
             }}
 
-// DT format for this
-
+// DT format version will look like:
+let movieDT = {
+                  'root/name' : 'The LEGO Batman'
+                , 'root/details/director' : Chris McKay'
+                , 'root/details/stars/0' : 'Will Anett'
+                , 'root/details/stars/1' : 'Michael Cera'
+                , 'root/details/stars/2' : 'Rosario Dawson'
+           }
 ```
+All structure complexity and brackets are represented in the object keys.
 
 
 ## Benefits
